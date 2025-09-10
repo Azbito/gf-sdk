@@ -2,8 +2,8 @@ TARGET = gf-sdk.dll
 CXX = g++
 CC = gcc
 CXXFLAGS = -Wall -O2 -std=c++23 -fPIC -static-libgcc -static-libstdc++
-INCLUDES = -I./include -I/mingw32/include
-LIBS = /mingw32/lib/liblua.a -lm -lstdc++ -static
+INCLUDES = -I./include -I./libs/lua/include
+LIBS = ./libs/lua/bin/liblua.a -lm -lstdc++ -static
 
 SRCS = $(wildcard src/*.cpp)
 OBJS = $(SRCS:.cpp=.o)
